@@ -14,23 +14,22 @@
 
 ---
 
-## 🎯 What This Portfolio Demonstrates
+## What This Portfolio Demonstrates
 
-This repository showcases **professional systems programming skills** through two focused C11 implementations:
-
+This repository shows ** systems programming skills** through two focused C11 implementations:
 1. **Mini Shell** - Low-level process lifecycle management with multi-stage pipelines, signal handling, and proper resource cleanup
 2. **Thread-Safe Queue** - Lock-based producer-consumer coordination achieving **~400K items/sec** with per-thread condition variables
 
 ### Key Skills Demonstrated
-✅ **Memory Management** - Zero leaks (Valgrind-verified), explicit ownership semantics
-✅ **Concurrency** - C11 threads, mutexes, condition variables, atomic operations
-✅ **Systems Programming** - POSIX signals, fork/exec/pipe, process groups, file descriptor handling
-✅ **Performance Engineering** - Optimized synchronization patterns, throughput benchmarking
-✅ **Production Readiness** - CI/CD pipeline, Docker containerization, comprehensive testing strategy
+✅ **Memory Management** : Zero leaks (Valgrind-verified), explicit ownership semantics
+✅ **Concurrency** : C11 threads, mutexes, condition variables, atomic operations
+✅ **Systems Programming** : POSIX signals, fork/exec/pipe, process groups, file descriptor handling
+✅ **Performance Engineering** : Optimized synchronization patterns, throughput benchmarking
+✅ **Production Readiness** : CI/CD pipeline, Docker containerization, comprehensive testing strategy
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Build and Run
 
@@ -64,7 +63,7 @@ docker run --rm -it linux-sys-prog ./myshell
 
 ---
 
-## 📂 Project Structure
+## Project Structure
 
 ```
 Linux-System-Programming/
@@ -90,7 +89,7 @@ Linux-System-Programming/
 
 ---
 
-## 🔧 Build System
+## Build System
 
 ### Available Targets
 
@@ -113,7 +112,7 @@ make help     # Show all targets
 
 ---
 
-## 📊 Performance Characteristics
+## Performance Characteristics
 
 ### Thread-Safe Queue Throughput
 
@@ -128,7 +127,7 @@ make help     # Show all targets
 
 ---
 
-## 🛠️ Component Details
+## Component Details
 
 ### 1. Mini Shell (`src/shell/`)
 
@@ -190,7 +189,7 @@ void destroyQueue(void);           // Cleanup
 
 ---
 
-## 🧪 Testing Strategy
+## Testing Strategy
 
 ### Automated Tests
 
@@ -206,7 +205,7 @@ valgrind --leak-check=full ./bin/queue_test
 valgrind --tool=helgrind ./bin/queue_test
 ```
 
-### Critical Edge Cases Tested
+### Edge Cases Tested
 
 | Component | Test Case | Status |
 |-----------|-----------|--------|
@@ -221,25 +220,7 @@ valgrind --tool=helgrind ./bin/queue_test
 
 ---
 
-## 🎓 Interview Preparation
-
-### 30-Second Pitch
-
-> "I built a minimal shell and thread-safe queue in pure C11 to demonstrate low-level systems expertise. The shell handles multi-stage pipelines with proper signal semantics, while the queue achieves **~400K items/sec** using per-thread condition variables—a pattern I saw in production databases. Both emphasize **correct resource management** and pragmatic design."
-
-### Top Technical Questions Covered
-
-1. **Race condition prevention** (mutex + per-thread condition variables)
-2. **Signal handling semantics** (SIGINT, SIGCHLD, SA_RESTART)
-3. **Debugging deadlocks** (GDB, Valgrind, lock ordering)
-4. **Memory management** (ownership rules, Valgrind verification)
-5. **Performance trade-offs** (mutex vs. lock-free, batch operations)
-
-**See [TECHNICAL_ANALYSIS.md](docs/TECHNICAL_ANALYSIS.md)** for in-depth Q&A and behavioral interview strategies.
-
----
-
-## 🔍 Code Quality
+## Code Quality
 
 ### Static Analysis
 
@@ -259,7 +240,7 @@ GitHub Actions workflow (`.github/workflows/ci.yml`):
 
 ---
 
-## 🐳 Docker Support
+## Docker Support
 
 ### Multi-Stage Build
 
@@ -279,7 +260,7 @@ USER sysuser
 
 ---
 
-## 📚 Documentation
+## Documentation
 
 - **[README.md](README.md)** - This file (overview, quick start, architecture)
 - **[TESTING.md](TESTING.md)** - Edge cases, test strategy, debugging guide
@@ -290,7 +271,7 @@ All source files include Doxygen-style comments with `@brief`, `@param`, and `@r
 
 ---
 
-## 🎯 Production Gaps & Future Enhancements
+## Gaps & Future Enhancements
 
 ### Known Limitations (Intentional Simplifications)
 
@@ -305,7 +286,7 @@ All source files include Doxygen-style comments with `@brief`, `@param`, and `@r
 
 ---
 
-## 🛡️ Security Considerations
+## Security Considerations
 
 - **Non-root Docker execution**: Container runs as `sysuser` (UID 1000)
 - **No shell injection vectors**: Uses `execvp()` directly, no `system()` calls
@@ -313,24 +294,7 @@ All source files include Doxygen-style comments with `@brief`, `@param`, and `@r
 
 ---
 
-## 📖 References and Learning Resources
-
-### POSIX Standards
-- [POSIX.1-2008 Specification](https://pubs.opengroup.org/onlinepubs/9699919799/)
-- [sigaction(2)](https://man7.org/linux/man-pages/man2/sigaction.2.html)
-- [pipe(2)](https://man7.org/linux/man-pages/man2/pipe.2.html)
-
-### C11 Threading
-- [ISO/IEC 9899:2011 (C11 Standard)](https://en.cppreference.com/w/c/thread)
-- [mtx_lock, cnd_wait](https://en.cppreference.com/w/c/thread/mtx_lock)
-
-### Debugging Tools
-- [Valgrind Manual](https://valgrind.org/docs/manual/manual.html)
-- [GDB Thread Debugging](https://sourceware.org/gdb/current/onlinedocs/gdb/)
-
----
-
-## 🤝 Contributing
+## Contributing
 
 This is a portfolio project, but feedback is welcome! If you spot a bug or have suggestions:
 
@@ -340,12 +304,12 @@ This is a portfolio project, but feedback is welcome! If you spot a bug or have 
 
 ---
 
-## ⚠️ Academic Integrity Notice
+## Academic Integrity Notice
 
 **This repository is for portfolio and educational purposes only.** If you are a student currently taking an Operating Systems course, copying this code violates academic integrity policies. I do not take responsibility for disciplinary actions against individuals who misuse this code.
 
 ---
-## 📄 License
+## License
 
 This project is licensed under the MIT License - see [LICENSE](LICENSE) file for details.
 
