@@ -1,8 +1,8 @@
 <div align="center">
   
-# Linux System Programming Portfolio
+# Linux System Programming
 
-**High-Performance C11 Systems Programming: Process Management, IPC & Concurrent Data Structures**
+**C11 systems programming: process management, IPC and concurrent data structures**
 
 <p align="center">
   <a href="https://github.com/odeliyach/Linux-System-Programming/actions"><img src="https://img.shields.io/github/actions/workflow/status/odeliyach/Linux-System-Programming/ci.yml?label=CI%20Build%20%26%20Test&color=BAFFC9&logo=github-actions&logoColor=white" alt="CI Build"></a>
@@ -14,18 +14,18 @@
 
 ---
 
-## What This Portfolio Demonstrates
+## What's in This Repository
 
-This repository shows ** systems programming skills** through two focused C11 implementations:
+Two C11 implementations:
 1. **Mini Shell** - Low-level process lifecycle management with multi-stage pipelines, signal handling, and proper resource cleanup
 2. **Thread-Safe Queue** - Lock-based producer-consumer coordination achieving **~400K items/sec** with per-thread condition variables
 
-### Key Skills Demonstrated
-✅ **Memory Management** : Zero leaks (Valgrind-verified), explicit ownership semantics
-✅ **Concurrency** : C11 threads, mutexes, condition variables, atomic operations
-✅ **Systems Programming** : POSIX signals, fork/exec/pipe, process groups, file descriptor handling
-✅ **Performance Engineering** : Optimized synchronization patterns, throughput benchmarking
-✅ **Production Readiness** : CI/CD pipeline, Docker containerization, comprehensive testing strategy
+### Topics Covered
+- **Memory Management**: Zero leaks (Valgrind-verified), explicit ownership semantics
+- **Concurrency**: C11 threads, mutexes, condition variables, atomic operations
+- **Systems Programming**: POSIX signals, fork/exec/pipe, process groups, file descriptor handling
+- **Performance Engineering**: Optimized synchronization patterns, throughput benchmarking
+- **CI and Docker**: CI/CD pipeline, Docker containerization, testing strategy
 
 ---
 
@@ -82,8 +82,8 @@ Linux-System-Programming/
 ├── docs/                         # Documentation (technical analysis, feedback, study plan)
 ├── .github/workflows/            # CI/CD pipeline
 │   └── ci.yml                   # Build and test automation
-├── Makefile                      # Professional build system
-├── Dockerfile                    # Production container
+├── Makefile                      # Build system
+├── Dockerfile                    # Container
 └── README.md                     # This file
 ```
 
@@ -209,14 +209,14 @@ valgrind --tool=helgrind ./bin/queue_test
 
 | Component | Test Case | Status |
 |-----------|-----------|--------|
-| Queue | Concurrent enqueue/dequeue | ✅ Covered |
-| Queue | Multiple producers, empty queue | ✅ Covered |
-| Queue | Throughput validation | ✅ Covered |
-| Shell | Zombie prevention (SIGCHLD) | ✅ Manual test |
-| Shell | FD cleanup in pipelines | ✅ Code review |
-| Shell | SIGINT delegation | ✅ Manual test |
+| Queue | Concurrent enqueue/dequeue | Covered |
+| Queue | Multiple producers, empty queue | Covered |
+| Queue | Throughput validation | Covered |
+| Shell | Zombie prevention (SIGCHLD) | Manual test |
+| Shell | FD cleanup in pipelines | Code review |
+| Shell | SIGINT delegation | Manual test |
 
-**See [TESTING.md](tests/TESTING.md)** for comprehensive edge case analysis and testing philosophy.
+**See [TESTING.md](tests/TESTING.md)** for edge case analysis and testing philosophy.
 
 ---
 
@@ -264,7 +264,7 @@ USER sysuser
 
 - **[README.md](README.md)** - This file (overview, quick start, architecture)
 - **[TESTING.md](tests/TESTING.md)** - Edge cases, test strategy, debugging guide
-- **[TECHNICAL_ANALYSIS.md](docs/TECHNICAL_ANALYSIS.md)** - Technical Q&A, elevator pitch, behavioral prep
+- **[TECHNICAL_ANALYSIS.md](docs/TECHNICAL_ANALYSIS.md)** - Technical Q&A
 
 All source files include Doxygen-style comments with `@brief`, `@param`, and `@return` annotations.
 
@@ -281,7 +281,7 @@ All source files include Doxygen-style comments with `@brief`, `@param`, and `@r
 | Shell | No job control (`fg`/`bg`) | Process groups with `setpgid()` |
 | Shell | Limited error propagation in pipelines | Per-stage exit status tracking |
 
-**Design Philosophy**: This project demonstrates **foundational systems knowledge**. I prioritized correctness and clarity over feature completeness, showing I can build the core mechanisms before adding complexity.
+**Design Philosophy**: I prioritized correctness and clarity over feature completeness, and built the core mechanisms before adding complexity.
 
 ---
 
@@ -295,7 +295,7 @@ All source files include Doxygen-style comments with `@brief`, `@param`, and `@r
 
 ## Contributing
 
-This is a portfolio project, but feedback is welcome! If you spot a bug or have suggestions:
+Feedback is welcome. If you spot a bug or have suggestions:
 
 1. Open an issue describing the problem
 2. Include steps to reproduce
