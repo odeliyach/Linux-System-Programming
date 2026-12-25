@@ -76,14 +76,14 @@ Linux-System-Programming/
 ├── include/                      # Public headers
 │   └── queue.h                  # Queue API
 ├── tests/                        # Test suites
-│   └── queue_test.c             # Producer-consumer benchmark
+│   ├── queue_test.c             # Producer-consumer benchmark
+│   └── TESTING.md               # Testing strategy and edge cases
 ├── System_Programming_Projects/  # Legacy structure (maintained for compatibility)
 ├── docs/                         # Documentation (technical analysis, feedback, study plan)
 ├── .github/workflows/            # CI/CD pipeline
 │   └── ci.yml                   # Build and test automation
 ├── Makefile                      # Professional build system
 ├── Dockerfile                    # Production container
-├── TESTING.md                    # Testing strategy and edge cases
 └── README.md                     # This file
 ```
 
@@ -216,7 +216,7 @@ valgrind --tool=helgrind ./bin/queue_test
 | Shell | FD cleanup in pipelines | ✅ Code review |
 | Shell | SIGINT delegation | ✅ Manual test |
 
-**See [TESTING.md](TESTING.md)** for comprehensive edge case analysis and testing philosophy.
+**See [TESTING.md](tests/TESTING.md)** for comprehensive edge case analysis and testing philosophy.
 
 ---
 
@@ -263,9 +263,8 @@ USER sysuser
 ## Documentation
 
 - **[README.md](README.md)** - This file (overview, quick start, architecture)
-- **[TESTING.md](TESTING.md)** - Edge cases, test strategy, debugging guide
+- **[TESTING.md](tests/TESTING.md)** - Edge cases, test strategy, debugging guide
 - **[TECHNICAL_ANALYSIS.md](docs/TECHNICAL_ANALYSIS.md)** - Technical Q&A, elevator pitch, behavioral prep
-- **[CV_FEEDBACK.md](docs/CV_FEEDBACK.md)** - Technical recruiter analysis (language recommendations)
 
 All source files include Doxygen-style comments with `@brief`, `@param`, and `@return` annotations.
 
